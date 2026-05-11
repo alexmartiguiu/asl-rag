@@ -1,0 +1,36 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+.python-version
+
+# uv
+uv.lock
+
+# Env / secrets
+.env
+.env.local
+*.local
+
+# Data
+data/snapshots/
+data/cache/
+!data/snapshots/.gitkeep
+
+# Qdrant local volume
+qdrant_storage/
+
+# Node / Vite
+web/node_modules/
+web/dist/
+web/.vite/
+
+# Editor / OS
+.DS_Store
+.idea/
+.vscode/
+*.swp
+
+# Logs
+*.log

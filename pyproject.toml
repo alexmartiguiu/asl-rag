@@ -1,0 +1,32 @@
+[project]
+name = "asl-rag"
+version = "0.1.0"
+description = "Semantic search over Agentic Systems Lab team profiles."
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.115",
+    "uvicorn[standard]>=0.34",
+    "qdrant-client>=1.12",
+    "google-genai>=1.0",
+    "playwright>=1.49",
+    "scholarly>=1.7",
+    "httpx>=0.28",
+    "beautifulsoup4>=4.13",
+    "lxml>=5.3",
+    "readability-lxml>=0.8",
+    "python-dotenv>=1.0",
+    "pydantic>=2.10",
+    "tenacity>=9.0",
+]
+
+[dependency-groups]
+dev = [
+    "ruff>=0.8",
+]
+
+[tool.uv]
+package = false
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
